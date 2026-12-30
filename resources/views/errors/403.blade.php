@@ -1,0 +1,1 @@
+@include('errors.page', ['code' => 403, 'title' => 'Akses tidak diizinkan', 'fallback' => 'Akun Anda tidak punya izin untuk membuka halaman atau menjalankan aksi ini. Hubungi owner bila Anda memerlukannya.', 'showDetail' => true])

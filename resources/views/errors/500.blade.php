@@ -1,0 +1,1 @@
+@include('errors.page', ['code' => 500, 'title' => 'Terjadi kesalahan sistem', 'fallback' => 'Permintaan gagal diproses. Data Anda tidak berubah. Coba lagi, dan hubungi admin bila masalah berlanjut.', 'showDetail' => false])

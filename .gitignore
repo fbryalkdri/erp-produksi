@@ -1,0 +1,53 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+/Varian Produk (product.product) (4).xlsx
+/Order Penjualan (sale.order) (1).xlsx
+/Jurnal (account.journal).xlsx
+/Entri Jurnal (account.move) (2).xlsx
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Data and local tooling that must never be pushed
+/database/odoo-fulfillment-*.json
+/database/*.sqlite*
+/.agent/
+/.agents/
+/.claude/
+/.gemini/
+/.opencode/
+/.impeccable/
+/.mcp.json
+/boost.json
+*.zip

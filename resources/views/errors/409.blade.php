@@ -1,0 +1,1 @@
+@include('errors.page', ['code' => 409, 'title' => 'Aksi tidak bisa dijalankan', 'fallback' => 'Status dokumen sudah berubah sehingga aksi ini tidak bisa dilanjutkan. Muat ulang dokumen lalu coba lagi.', 'showDetail' => true])

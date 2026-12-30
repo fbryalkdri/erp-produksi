@@ -1,0 +1,1 @@
+<span class="avatar {{ $size ?? '' }}" aria-hidden="true">{{ \Illuminate\Support\Str::of($name ?? '')->squish()->explode(' ')->filter()->take(2)->map(fn (string $part): string => mb_strtoupper(mb_substr($part, 0, 1)))->join('') ?: '?' }}</span>

@@ -1,0 +1,1 @@
+@include('errors.page', ['code' => 419, 'title' => 'Sesi halaman kedaluwarsa', 'fallback' => 'Halaman terlalu lama terbuka, atau Anda sudah masuk dengan akun lain di tab lain. Muat ulang halaman, periksa akun yang sedang dipakai di pojok kanan atas, lalu kirim ulang formulir.', 'showDetail' => false])
