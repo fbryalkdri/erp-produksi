@@ -2,8 +2,6 @@
 
 ERP untuk usaha sablon kemasan (cup, paper cup, lunch box), dari prospek sampai laporan keuangan.
 
-> Repo portofolio. Nama usaha "Contoh" dan logonya fiktif. Pelanggan, kontak, rekening, dan transaksi di dalamnya fiktif.
-
 ![Dashboard](docs/images/dashboard.png)
 
 ## Fitur
